@@ -1,0 +1,48 @@
+Collecting sklearn==0.0 (from -r requirements_test1.txt (line 3))
+  Downloading sklearn-0.0.tar.gz (1.1 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting numpy==1.26.4 (from -r requirements_test1.txt (line 4))
+  Downloading numpy-1.26.4-cp311-cp311-win_amd64.whl.metadata (61 kB)
+Collecting numba==0.56.4 (from -r requirements_test1.txt (line 5))
+  Downloading numba-0.56.4.tar.gz (2.4 MB)
+     ---------------------------------------- 2.4/2.4 MB 2.1 MB/s  0:00:01
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  Getting requirements to build wheel did not run successfully.
+  exit code: 1
+  
+  [21 lines of output]
+  Traceback (most recent call last):
+    File "C:\anaconda3\envs\lhz\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 389, in <module>
+      main()
+    File "C:\anaconda3\envs\lhz\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 373, in main
+      json_out["return_val"] = hook(**hook_input["kwargs"])
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\anaconda3\envs\lhz\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 143, in get_requires_for_build_wheel
+      return hook(config_settings)
+             ^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\lhz34\AppData\Local\Temp\pip-build-env-nc65t9ja\overlay\Lib\site-packages\setuptools\build_meta.py", line 333, in get_requires_for_build_wheel
+      return self._get_build_requires(config_settings, requirements=[])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\lhz34\AppData\Local\Temp\pip-build-env-nc65t9ja\overlay\Lib\site-packages\setuptools\build_meta.py", line 301, in _get_build_requires
+      self.run_setup()
+    File "C:\Users\lhz34\AppData\Local\Temp\pip-build-env-nc65t9ja\overlay\Lib\site-packages\setuptools\build_meta.py", line 520, in run_setup
+      super().run_setup(setup_script=setup_script)
+    File "C:\Users\lhz34\AppData\Local\Temp\pip-build-env-nc65t9ja\overlay\Lib\site-packages\setuptools\build_meta.py", line 317, in run_setup
+      exec(code, locals())
+    File "<string>", line 51, in <module>
+    File "<string>", line 48, in _guard_py_ver
+  RuntimeError: Cannot install on Python version 3.11.15; only versions >=3.7,<3.11 are supported.
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+ERROR: Failed to build 'numba' when getting requirements to build wheel 
